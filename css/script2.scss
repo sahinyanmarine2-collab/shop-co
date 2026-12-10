@@ -1,0 +1,37 @@
+#box1 {
+    width: 200px;
+    height: 100px;
+    background: rgb(58, 250, 70);
+    transition: 0.3s;
+
+    &.active {
+        background: red;
+        border: 3px solid black;
+    }
+}
+
+#box2 {
+    width: 200px;
+    height: 100px;
+    background: yellow;
+    transition: 0.3s;
+
+    &.remove {
+        background: blue;
+        border: 5px solid yellow;
+    }
+
+}
+
+#box3 {
+    width: 200px;
+    height: 100px;
+    background: black;
+    border: 5px solid rgb(221, 25, 25);
+    transition: 0.3s;
+
+    &.toggle {
+        background: white;
+        border: 5px solid black;
+    }
+}

@@ -1,0 +1,29 @@
+#box1 {
+  width: 200px;
+  height: 100px;
+  background: #3afa46;
+  transition: 0.3s; }
+  #box1.active {
+    background: red;
+    border: 3px solid black; }
+
+#box2 {
+  width: 200px;
+  height: 100px;
+  background: yellow;
+  transition: 0.3s; }
+  #box2.remove {
+    background: blue;
+    border: 5px solid yellow; }
+
+#box3 {
+  width: 200px;
+  height: 100px;
+  background: black;
+  border: 5px solid #dd1919;
+  transition: 0.3s; }
+  #box3.toggle {
+    background: white;
+    border: 5px solid black; }
+
+/*# sourceMappingURL=script2.css.map */

@@ -1,0 +1,281 @@
+[
+    {
+        "id": 0,
+        "img": "product1.png",
+        "name": "Gradient Graphic T-shirt",
+        "price": 145,
+        "rate": 3.5,
+        "size": "Large",
+        "color": [
+            "white",
+            "pink",
+            "blue",
+            "orange",
+            "green"
+        ],
+        "type": "tshirt"
+    },
+    {
+        "id": 1,
+        "img": "product2.png",
+        "name": "Polo with Tipping Details",
+        "price": 180,
+        "rate": 4.5,
+        "size": "Medium",
+        "color": [
+            "pink",
+            "orange",
+            "white"
+        ],
+        "type": "shirt"
+    },
+    {
+        "id": 2,
+        "img": "product3.png",
+        "name": "Black Striped T-shirt",
+        "price": 120,
+        "oldprice": 150,
+        "discount": 30,
+        "rate": 5,
+        "size": "Large",
+        "color": [
+            "white",
+            "black"
+        ],
+        "type": "tshirt"
+    },
+    {
+        "id": 3,
+        "img": "product4.png",
+        "name": "Polo with Tipping Details",
+        "price": 240,
+        "oldprice": 260,
+        "discount": 20,
+        "rate": 3.5,
+        "size": "Medium",
+        "color": [
+            "blue"
+        ],
+        "type": "jeans"
+    },
+    {
+        "id": 4,
+        "img": "product5.png",
+        "name": "Checkered Shirt",
+        "price": 180,
+        "rate": 4.5,
+        "size": "Small",
+        "color": [
+            "red",
+            "blue",
+            "white"
+        ],
+        "type": "shirt"
+    },
+    {
+        "id": 5,
+        "img": "product6.png",
+        "name": "Sleeve Striped T-shirt",
+        "price": 130,
+        "oldprice": 160,
+        "discount": 30,
+        "rate": 4.5,
+        "size": "Large",
+        "color": [
+            "orange",
+            "black"
+        ],
+        "type": "tshirt"
+    },
+    {
+        "id": 6,
+        "img": "product7.png",
+        "name": "Vertical Striped T-shirt",
+        "price": 212,
+        "oldprice": 232,
+        "discount": 20,
+        "rate": 5,
+        "size": "Large",
+        "color": [
+            "green",
+            "white",
+            "black"
+        ],
+        "type": "tshirt"
+    },
+    {
+        "id": 7,
+        "img": "product8.png",
+        "name": "Courage Graphic T-shirt",
+        "price": 145,
+        "rate": 4,
+        "size": "Small",
+        "color": [
+            "orange",
+            "white",
+            "green"
+        ],
+        "type": "tshirt"
+    },
+    {
+        "id": 8,
+        "img": "product9.png",
+        "name": "Loose Fit Bermuda Shorts",
+        "price": 80,
+        "rate": 3,
+        "size": "Medium",
+        "color": [
+            "blue"
+        ],
+        "type": "shorts"
+    },
+    {
+        "id": 9,
+        "img": "product1.png",
+        "name": "Classic White Shirt",
+        "price": 170,
+        "rate": 4,
+        "size": "Medium",
+        "color": [
+            "white",
+            "blue"
+        ],
+        "type": "shirt"
+    },
+    {
+        "id": 10,
+        "img": "product2.png",
+        "name": "Slim Fit Jeans",
+        "price": 220,
+        "oldprice": 260,
+        "discount": 40,
+        "rate": 4.5,
+        "size": "Large",
+        "color": [
+            "blue",
+            "black"
+        ],
+        "type": "jeans"
+    },
+    {
+        "id": 11,
+        "img": "product3.png",
+        "name": "Casual Hoodie",
+        "price": 190,
+        "rate": 5,
+        "size": "Large",
+        "color": [
+            "black",
+            "green"
+        ],
+        "type": "hoodie"
+    },
+    {
+        "id": 12,
+        "img": "product4.png",
+        "name": "Cargo Shorts",
+        "price": 95,
+        "rate": 4,
+        "size": "Medium",
+        "color": [
+            "green",
+            "black"
+        ],
+        "type": "shorts"
+    },
+    {
+        "id": 13,
+        "img": "product5.png",
+        "name": "Printed T-shirt",
+        "price": 135,
+        "oldprice": 160,
+        "discount": 25,
+        "rate": 4.5,
+        "size": "Small",
+        "color": [
+            "orange",
+            "white"
+        ],
+        "type": "tshirt"
+    },
+    {
+        "id": 14,
+        "img": "product6.png",
+        "name": "Denim Jacket",
+        "price": 280,
+        "rate": 5,
+        "size": "Large",
+        "color": [
+            "blue"
+        ],
+        "type": "jacket"
+    },
+    {
+        "id": 15,
+        "img": "product7.png",
+        "name": "Oversized Hoodie",
+        "price": 210,
+        "oldprice": 250,
+        "discount": 40,
+        "rate": 4,
+        "size": "Large",
+        "color": [
+            "pink",
+            "black"
+        ],
+        "type": "hoodie"
+    },
+    {
+        "id": 16,
+        "img": "product8.png",
+        "name": "Summer Polo Shirt",
+        "price": 165,
+        "rate": 4.5,
+        "size": "Medium",
+        "color": [
+            "red",
+            "white"
+        ],
+        "type": "shirt"
+    },
+    {
+        "id": 17,
+        "img": "product9.png",
+        "name": "Sports T-shirt",
+        "price": 110,
+        "rate": 3.5,
+        "size": "Small",
+        "color": [
+            "green",
+            "blue"
+        ],
+        "type": "tshirt"
+    },
+    {
+        "id": 18,
+        "img": "product1.png",
+        "name": "Regular Fit Jeans",
+        "price": 230,
+        "oldprice": 270,
+        "discount": 40,
+        "rate": 5,
+        "size": "Large",
+        "color": [
+            "black"
+        ],
+        "type": "jeans"
+    },
+    {
+        "id": 19,
+        "img": "product2.png",
+        "name": "Basic Sweatshirt",
+        "price": 150,
+        "rate": 4,
+        "size": "Medium",
+        "color": [
+            "gray",
+            "white"
+        ],
+        "type": "sweatshirt"
+    }
+]

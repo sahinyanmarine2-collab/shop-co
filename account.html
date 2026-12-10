@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account</title>
+
+    <link rel="stylesheet" href="assets/css/account.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="profile-card">
+
+            <h1>
+                Welcome 👋
+            </h1>
+
+
+            <h2 id="fullName"></h2>
+            <div class="profile-img-box">
+
+                <img id="profileImg" src="assets/images/default-avatar.png" />
+
+                <input type="file" id="imgInput" accept="image/*" />
+
+            </div>
+
+            <div class="info">
+
+                <p>
+                    <strong>Email:</strong>
+                    <span id="email"></span>
+                </p>
+
+                <p>
+                    <strong>Balance:</strong>
+                    <span id="balance"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card-box">
+
+            <h2>SHOP.CO CARD</h2>
+
+            <p id="cardNumber"></p>
+
+            <div class="card-bottom">
+
+                <span id="cardName"></span>
+
+                <span id="cardDate"></span>
+
+            </div>
+
+        </div>
+        <div id="ordersBox"></div>
+
+        <a href="homepage.html" class="btn">
+            Go Shopping
+        </a>
+        <button id="logoutBtn" class="logout-btn">
+            Logout
+        </button>
+
+    </div>
+
+    <script src="assets/js/account.js"></script>
+
+</body>
+
+</html>

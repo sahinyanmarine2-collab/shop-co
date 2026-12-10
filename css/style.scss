@@ -1,0 +1,387 @@
+//color
+$color-white-100: white;
+$color-white-200: #fff;
+$color-orange-100: orangered;
+
+
+//functions
+@mixin flexbox() {
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    position: fixed;
+    width: 100%;
+    background: black;
+    z-index: 1000;
+
+    .nav {
+        @include flexbox();
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 60px;
+
+        .logo {
+            a {
+                color: $color-white-100;
+                text-decoration: none;
+                font-size: 30px;
+                margin-left: 100px;
+
+                &:hover {
+                    color: $color-orange-100;
+                }
+            }
+        }
+
+        .menu {
+            @include flexbox();
+            gap: 27px;
+            list-style: none;
+            margin-left: -20px;
+            font-size: 14px;
+
+            a {
+                color: $color-white-100;
+                text-decoration: none;
+                transition: 0.3s;
+
+                &:hover {
+                    color: $color-orange-100;
+                }
+            }
+
+            .active {
+                color: $color-orange-100;
+            }
+        }
+
+        .icons {
+            @include flexbox();
+            gap: 15px;
+
+            img {
+                width: 20px;
+                height: 20px;
+
+                &:nth-child(3) {
+                    width: 25px;
+                    height: 23px;
+                }
+            }
+
+            i {
+                display: block;
+                margin-bottom: 8px;
+                cursor: pointer;
+                color: #555;
+
+                &:hover {
+                    color: red;
+                }
+            }
+        }
+    }
+}
+
+.hero {
+    height: 100vh;
+    background: url("../images/Gym.jpg") center/cover no-repeat;
+    @include flexbox();
+    justify-content: center;
+    align-items: center;
+
+    .overlay {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-content {
+        position: relative;
+        color: $color-white-100;
+        text-align: center;
+
+        .subtitle {
+            color: #aaa;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            @include flexbox();
+            justify-content: center;
+            gap: 20px;
+
+            .btn1 {
+                background: transparent;
+                color: $color-white-100;
+                border: none;
+                cursor: pointer;
+                margin-top: 19px;
+
+                &:hover {
+                    color: $color-orange-100
+                }
+            }
+
+            .btn2 {
+                border: 1px solid $color-orange-100;
+                color: $color-orange-100;
+                background: transparent;
+                padding: 18px 30px;
+
+                &:hover {
+                    background: $color-white-100;
+                }
+            }
+        }
+    }
+}
+
+.about {
+    background: #0d0d0d;
+    color: $color-white-100;
+    padding: 100px 60px;
+
+    .about-container {
+        @include flexbox();
+        gap: 60px;
+
+        .about-left,
+        .about-right {
+            flex: 1;
+        }
+
+        .about-right {
+            border-left: 1px solid #333;
+            padding-left: 40px;
+        }
+    }
+}
+
+.contact {
+    background: #f5f5f5;
+    padding: 80px 5%;
+
+    .contact-container {
+        max-width: 1200px;
+        margin: auto;
+        @include flexbox();
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 40px;
+
+        .left {
+            width: 50%;
+            @include flexbox();
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .right {
+            @include flexbox();
+            flex-direction: column;
+            gap: 30px;
+
+            &-content {
+                @include flexbox();
+                flex-direction: row;
+                gap: 10px;
+            }
+
+            .card {
+                width: 260px;
+                background: $color-white-200;
+                overflow: hidden;
+
+                img {
+                    width: 100%;
+                    height: 260px;
+                    object-fit: cover;
+                    display: block;
+                }
+
+                .info {
+                    padding: 20px;
+                }
+            }
+        }
+    }
+}
+
+.classes {
+    padding: 80px 5%;
+    text-align: center;
+    background: #f5f5f5;
+
+    .class-cards {
+        @include flexbox();
+        gap: 30px;
+        flex-wrap: wrap;
+
+        .class-card {
+            width: 400px;
+            background: $color-white-200;
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.schedule {
+    background: #0b0b0b;
+    color: $color-white-200;
+    padding: 100px 20px;
+    text-align: center;
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th {
+        background: #ff3c00;
+        padding: 16px;
+    }
+
+    td {
+        padding: 10px;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+    }
+}
+
+.contact {
+    padding: 100px 20%;
+    background: #f5f5f5;
+
+    .contact-container {
+        @include flexbox();
+        max-width: 1000px;
+        margin: auto;
+        gap: 60px;
+    }
+}
+
+.footer {
+    background: #f5f5f5;
+    padding: 30px 5%;
+
+    .footer-container {
+        @include flexbox();
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+}
+
+/* MEDIA */
+@media (max-width: 480px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .about {
+        padding: 50px 20px;
+
+        .about-container {
+            flex-direction: column;
+        }
+
+        .about-right {
+            border-left: none;
+            padding-left: 0;
+        }
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .right {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .class-card {
+        width: 100%;
+    }
+
+    .schedule {
+        padding: 50px 10px;
+
+        table {
+            min-width: 700px;
+        }
+    }
+
+    .contact {
+        padding: 50px 20px;
+
+        .contact-container {
+            flex-direction: column;
+        }
+
+        iframe {
+            width: 100%;
+        }
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo a {
+        font-size: 28px;
+    }
+}

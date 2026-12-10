@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,
+            #0f0f0f,
+            #1e1e1e,
+            #2c2c2c);
+    color: white;
+    min-height: 100vh;
+    padding: 50px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 80px;
+
+    padding: 30px;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, .05);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, .1);
+
+    transition: .5s;
+}
+
+.brand:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(255, 255, 255, .1);
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.brand img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    transition: .5s;
+}
+
+.brand:hover img {
+    transform: scale(1.05);
+}
+
+.info {
+    flex: 1;
+}
+
+.info h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+    background: linear-gradient(to right, white, gray);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.info p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #d8d8d8;
+}
+
+.brand:nth-child(3) img {
+    width: 300px;
+    height: 350px;
+}
+
+//SEARCH
+.search-box-brand {
+    width: 450px;
+    margin: 40px auto;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 15px 20px;
+
+    background: rgba(255, 255, 255, .08);
+
+    border-radius: 40px;
+
+    border: 1px solid rgba(255, 255, 255, .1);
+
+    backdrop-filter: blur(10px);
+}
+
+.search-box-brand img {
+    width: 50px;
+    height: 40px;
+}
+
+.search-box-brand input {
+    width: 100%;
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: white;
+    font-size: 17px;
+}
+
+.search-box-brand input::placeholder {
+    color: #bdbdbd;
+}
+
+//BTN
+.brandBtn {
+
+    .backBtn {
+        padding: 10px;
+        color: white;
+        text-decoration: none;
+
+        font-size: 22px;
+        font-weight: 800;
+
+        transition: .3s;
+
+        &:hover {
+            color: purple;
+        }
+
+        &:active {
+            color: red;
+        }
+    }
+}

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/productdetails.css">
+    <title>Product Detail</title>
+</head>
+
+<body>
+    <div class="top-bar">
+        <p>Sign up and get 20% off to your first order <a href="#">Sign up Now</a></p>
+        <img src="assets/images/Vector (1).png">
+    </div>
+    <header class="header">
+        <div class="header-container">
+            <div class="mobile-menu">
+                ☰
+            </div>
+            <div id="logoPage" class="logo">SHOP.CO</div>
+            <nav class="header-nav">
+                <a href="category.html">Shop</a>
+                <a href="category.html">On Sale</a>
+                <a href="#">New Arrivals</a>
+                <a href="brand.html">Brands</a>
+            </nav>
+            <div class="header-right">
+                <div class="search-box">
+                    <img src="assets/images/Frame (3).png" alt="Search">
+                    <input type="text" id="searchInput" placeholder="Search for products...">
+                </div>
+
+                <div class="header-icons">
+
+                    <a href="cart.html">
+                        <img src="assets/images/Frame (1).png">
+                    </a>
+                    <a href="profile.html">
+                        <img src="assets/images/Frame (2).png">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!--PRODUCT-->
+    <section class="product">
+        <div class="container-product">
+            <div class="product-box">
+                <div class="product-left">
+                    <div class="thumbnails">
+                        <img src="assets/images/shirt1.png">
+                        <img src="assets/images/shirt2.png">
+                        <img src="assets/images/shirt3.png">
+                    </div>
+                </div>
+                <div class="main-image">
+                    <img id="mainImg">
+                </div>
+            </div>
+            <div class="product-right">
+                <h1 id="productName"></h1>
+
+                <div class="product-rate">
+                    <span class="rate-text" id="productRate"></span>
+                </div>
+                <div class="product-price">
+                    <span id="productPrice"></span>
+                </div>
+
+                <p class="product-desc" id="productDesc"></p>
+
+                <!-- COLORS -->
+                <div class="color-box" id="colors"></div>
+
+                <!-- SIZE -->
+                <div class="size-box" id="sizes"></div>
+
+                <div class="product-cart">
+                    <div class="quantity">
+
+                        <button id="minusBtn">-</button>
+
+                        <span id="qty">1</span>
+
+                        <button id="plusBtn">+</button>
+
+                    </div>
+
+                    <button class="add-btn" onclick="addToCart()">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- QUANTITY -->
+
+
+
+
+        </div>
+
+        </div>
+    </section>
+    <!--Reviews-->
+    <!--Reviews-->
+    <section class="reviews">
+
+        <div class="container-reviews">
+
+            <div class="review-tabs">
+
+                <a href="#" class="tab-btn" data-tab="0">
+                    Product Details
+                </a>
+
+                <a href="#" class="tab-btn active" data-tab="1">
+                    Rating & Reviews
+                </a>
+
+                <a href="#" class="tab-btn" data-tab="2">
+                    FAQs
+                </a>
+
+            </div>
+
+
+            <div class="tab-content">
+
+                <!-- Product Details -->
+
+                <div class="tab-pane">
+
+                    <div class="faq-box">
+
+                        <h2>Frequently Asked Questions</h2>
+
+                        <div class="faq-item">
+                            <h3>🚚 Is shipping free?</h3>
+
+                            <p>
+                                Yes, we provide free standard shipping for all orders
+                                above $50. Orders below this amount may include a
+                                shipping fee depending on your location.
+                            </p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>↩ Can I return or exchange the product?</h3>
+
+                            <p>
+                                Absolutely. You can return or exchange products within
+                                30 days of receiving your order as long as the item
+                                remains unused and in its original condition.
+                            </p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>📦 How long does delivery take?</h3>
+
+                            <p>
+                                Delivery usually takes between 3–7 business days.
+                                International orders may require additional time
+                                depending on customs and destination.
+                            </p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>💳 What payment methods do you accept?</h3>
+
+                            <p>
+                                We accept Visa, Mastercard, PayPal,
+                                Apple Pay and Google Pay.
+                            </p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>👕 How do I choose the correct size?</h3>
+
+                            <p>
+                                We recommend checking our size guide before placing
+                                your order. Measurements are provided for better accuracy.
+                            </p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>🔒 Is my payment information secure?</h3>
+
+                            <p>
+                                Yes, all transactions are encrypted and protected
+                                using secure payment technology.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Reviews -->
+
+                <div class="tab-pane active">
+
+                    <div class="reviews-top">
+
+                        <h2>
+                            All Reviews <span>(451)</span>
+                        </h2>
+
+                        <div class="reviews-actions">
+
+                            <img src="assets/images/Frame 19.png">
+                            <img src="assets/images/Frame 18.png">
+                            <img src="assets/images/Frame 20.png">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="reviews-grid">
+
+                        <div class="review-card">
+                            <div class="review-head">
+                                <div class="stars">
+                                    <img src="assets/images/rate4.5.png">
+                                </div>
+                                <span class="dots">•••</span>
+                            </div>
+
+                            <div class="review-name">
+                                <h3>Samantha D.</h3>
+                                <img src="assets/images/check.png">
+                            </div>
+
+                            <p>
+                                "I absolutely love this t-shirt! The design is unique and the
+                                fabric feels so comfortable. It's become my favorite go-to shirt."
+                            </p>
+
+                            <h4>Posted on August 14, 2023</h4>
+                        </div>
+
+
+                        <div class="review-card">
+                            <div class="review-head">
+                                <div class="stars">
+                                    <img src="assets/images/rate4.png">
+                                </div>
+                                <span class="dots">•••</span>
+                            </div>
+
+                            <div class="review-name">
+                                <h3>Alex M.</h3>
+                                <img src="assets/images/check.png">
+                            </div>
+
+                            <p>
+                                "The t-shirt exceeded my expectations! The colors are vibrant
+                                and the print quality is top-notch."
+                            </p>
+
+                            <h4>Posted on August 15, 2023</h4>
+                        </div>
+
+
+                        <div class="review-card">
+                            <div class="review-head">
+                                <div class="stars">
+                                    <img src="assets/images/rate3.5.png">
+                                </div>
+
+                                <span class="dots">•••</span>
+                            </div>
+
+                            <div class="review-name">
+                                <h3>Ethan R.</h3>
+                                <img src="assets/images/check.png">
+                            </div>
+
+                            <p>
+                                "This t-shirt is a must-have for anyone who appreciates good design.
+                                The fit is perfect."
+                            </p>
+
+                            <h4>Posted on August 16, 2023</h4>
+                        </div>
+
+
+                        <div class="review-card">
+                            <div class="review-head">
+                                <div class="stars">
+                                    <img src="assets/images/rate4.png">
+                                </div>
+                                <span class="dots">•••</span>
+                            </div>
+
+                            <div class="review-name">
+                                <h3>Olivia P.</h3>
+                                <img src="assets/images/check.png">
+                            </div>
+
+                            <p>
+                                "As a UI/UX enthusiast, I value simplicity and functionality.
+                                It feels great to wear."
+                            </p>
+
+                            <h4>Posted on August 17, 2023</h4>
+                        </div>
+
+
+                        <div class="review-card">
+                            <div class="review-head">
+                                <div class="stars">
+                                    <img src="assets/images/rate4.5.png">
+                                </div>
+                                <span class="dots">•••</span>
+                            </div>
+
+                            <div class="review-name">
+                                <h3>Liam K.</h3>
+                                <img src="assets/images/check.png">
+                            </div>
+
+                            <p>
+                                "This t-shirt is a fusion of comfort and creativity."
+                            </p>
+
+                            <h4>Posted on August 18, 2023</h4>
+                        </div>
+
+
+                        <div class="review-card">
+                            <div class="review-head">
+                                <div class="stars">
+                                    <img src="assets/images/rate4.5.png">
+                                </div>
+                                <span class="dots">•••</span>
+                            </div>
+
+                            <div class="review-name">
+                                <h3>Ava H.</h3>
+                                <img src="assets/images/check.png">
+                            </div>
+
+                            <p>
+                                "I'm not just wearing a t-shirt; I'm wearing a piece of design philosophy."
+                            </p>
+
+                            <h4>Posted on August 19, 2023</h4>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+                <!-- FAQ -->
+
+                <div class="tab-pane">
+
+                    <div class="faq-box">
+
+                        <h2>FAQs</h2>
+
+                        <div class="faq-item">
+
+                            <h4>
+                                Is shipping free?
+                            </h4>
+
+                            <p>
+                                Yes, for orders above $50.
+                            </p>
+
+                        </div>
+
+                        <div class="faq-item">
+
+                            <h4>
+                                Can I return this product?
+                            </h4>
+
+                            <p>
+                                Returns accepted within 30 days.
+                            </p>
+
+                        </div>
+
+                        <div class="faq-item">
+
+                            <h4>
+                                Delivery time?
+                            </h4>
+
+                            <p>
+                                Delivery takes 3–7 business days.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--Also-->
+    <section class="also-like">
+        <div class="container-also">
+            <h2>YOU MIGHT ALSO LIKE</h2>
+
+            <div class="also-box">
+
+                <div class="also-card">
+                    <img src="assets/images/shirt5.png">
+                    <h3>Polo with Contrast Trims</h3>
+                    <div class="rating">
+                        <img src="assets/images/rate4.png">
+                        <span>4.0/5</span>
+                    </div>
+                    <div class="also-price">
+                        <img src="assets/images/$212.png">
+                        <img src="assets/images/$242.png">
+                        <img src="assets/images/discount20.png">
+                    </div>
+                </div>
+
+                <div class="also-card">
+                    <img src="assets/images/shirt6.png">
+                    <h3>Gradient Graphic T-shirt</h3>
+                    <div class="rating">
+                        <img src="assets/images/rate3.5.png">
+                        <span>3.5/5</span>
+                    </div>
+                    <div class="also-price">
+                        <img src="assets/images/$145.png">
+                    </div>
+
+                </div>
+
+                <div class="also-card">
+                    <img src="assets/images/shirt7.png">
+                    <h3>Polo with Tipping Details</h3>
+                    <div class="rating">
+                        <img src="assets/images/rate4.5.png">
+                        <span>4.5/5</span>
+                    </div>
+                    <div class="also-price">
+                        <img src="assets/images/$180.png">
+                    </div>
+                </div>
+
+                <div class="also-card">
+                    <img src="assets/images/shirt8.png">
+                    <h3>Black Striped T-shirt</h3>
+                    <div class="rating">
+                        <img src="assets/images/rate5.png">
+                        <span>5.0/5</span>
+                    </div>
+                    <div class="also-price">
+                        <img src="assets/images/$120.png">
+                        <img src="assets/images/$150.png">
+                        <img src="assets/images/discount30.png">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!--Footer-->
+    <section class="newsletter">
+        <div class="container-newsletter">
+            <div class="newsletter-box">
+
+                <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+
+                <div class="newsletter-right">
+                    <div class="input-box">
+                        <img src="assets/images/mail.png">
+                        <input type="text" placeholder="Enter your email address">
+                    </div>
+
+                    <button>Subscribe to Newsletter</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <div class="footer-left">
+                <h2>SHOP.CO</h2>
+                <p>
+                    We have clothes that suits your style and which you're proud to wear.
+                    From women to men.
+                </p>
+
+                <div class="socials">
+                    <img src="assets/images/twitter.png">
+                    <img src="assets/images/facebook.png">
+                    <img src="assets/images/instagram.png">
+                    <img src="assets/images/github.png">
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>COMPANY</h4>
+                    <a href="#">About</a>
+                    <a href="#">Features</a>
+                    <a href="#">Works</a>
+                    <a href="#">Career</a>
+                </div>
+
+                <div>
+                    <h4>HELP</h4>
+                    <a href="#">Customer Support</a>
+                    <a href="#">Delivery Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div>
+                    <h4>FAQ</h4>
+                    <a href="#">Account</a>
+                    <a href="#">Manage Deliveries</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Payments</a>
+                </div>
+
+                <div>
+                    <h4>RESOURCES</h4>
+                    <a href="#">Free eBooks</a>
+                    <a href="#">Development Tutorial</a>
+                    <a href="#">How to - Blog</a>
+                    <a href="#">Youtube Playlist</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Shop.co © 2000-2023, All Rights Reserved</p>
+
+            <div class="payments">
+                <img src="assets/images/visa.png">
+                <img src="assets/images/mastercard.png">
+                <img src="assets/images/paypal.png">
+                <img src="assets/images/applepay.png">
+                <img src="assets/images/gpay.png">
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/productdetails.js"></script>
+    <script src="assets/js/search.js"></script>
+</body>
+
+</html>

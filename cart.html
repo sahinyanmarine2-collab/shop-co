@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/cart.css">
+    <title>Cart Page</title>
+</head>
+
+<body>
+    <!--TOP-BAR-->
+    <div class="top-bar">
+        <p>Sign up and get 20% off to your first order <a href="#">Sign up Now</a></p>
+        <img src="assets/images/Vector (1).png">
+    </div>
+    <header class="header">
+        <div class="header-container">
+            <div id="logoPage" class="logo">SHOP.CO</div>
+            <nav class="header-nav">
+                <a href="category.html">Shop</a>
+                <a href="category.html">On Sale</a>
+                <a href="homepage.html#new-arrivals">New Arrivals</a>
+                <a href="brand.html">Brands</a>
+            </nav>
+            <div class="header-right">
+                <div class="search-box">
+                    <img src="assets/images/Frame (3).png" alt="Search">
+                    <input type="text" id="searchInput" placeholder="Search for products...">
+                </div>
+
+                <div class="header-icons">
+
+                    <a href="cart.html">
+                        <img src="assets/images/Frame (1).png">
+                    </a>
+                    <a href="profile.html">
+                        <img src="assets/images/Frame (2).png">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!--Main-->
+    <main class="cart-page">
+        <div class="cart-container">
+            <h1>Your cart</h1>
+
+            <div class="cart-content">
+                <div class="cart-items" id="cartItems"></div>
+
+                <div class="order-summary">
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <b>$<span id="subtotal">0</span></b>
+                    </div>
+
+                    <div class="summary-row discount">
+                        <span>Discount (-20%)</span>
+                        <b>-$<span id="discount">0</span></b>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery Fee</span>
+                        <b>$15</b>
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <b>$<span id="cartTotal">0</span></b>
+                    </div>
+
+                    <div class="promo">
+                        <input type="text" id="promoCode" placeholder="Add promo code">
+                        <button id="applyBtn">Apply</button>
+                    </div>
+
+                    <button id="checkoutBtn" class="checkout-btn">Go to Checkout →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <!--FOOTER-->
+    <section class="newsletter">
+        <div class="container-newsletter">
+            <div class="newsletter-box">
+
+                <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+
+                <div class="newsletter-right">
+                    <div class="input-box">
+                        <img src="assets/images/mail.png">
+                        <input type="text" placeholder="Enter your email address">
+                    </div>
+
+                    <button>Subscribe to Newsletter</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <div class="footer-left">
+                <h2>SHOP.CO</h2>
+                <p>
+                    We have clothes that suits your style and which you're proud to wear.
+                    From women to men.
+                </p>
+
+                <div class="socials">
+                    <img src="assets/images/twitter.png">
+                    <img src="assets/images/facebook.png">
+                    <img src="assets/images/instagram.png">
+                    <img src="assets/images/github.png">
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>COMPANY</h4>
+                    <a href="#">About</a>
+                    <a href="#">Features</a>
+                    <a href="#">Works</a>
+                    <a href="#">Career</a>
+                </div>
+
+                <div>
+                    <h4>HELP</h4>
+                    <a href="#">Customer Support</a>
+                    <a href="#">Delivery Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div>
+                    <h4>FAQ</h4>
+                    <a href="#">Account</a>
+                    <a href="#">Manage Deliveries</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Payments</a>
+                </div>
+
+                <div>
+                    <h4>RESOURCES</h4>
+                    <a href="#">Free eBooks</a>
+                    <a href="#">Development Tutorial</a>
+                    <a href="#">How to - Blog</a>
+                    <a href="#">Youtube Playlist</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Shop.co © 2000-2023, All Rights Reserved</p>
+
+            <div class="payments">
+                <img src="assets/images/visa.png">
+                <img src="assets/images/mastercard.png">
+                <img src="assets/images/paypal.png">
+                <img src="assets/images/applepay.png">
+                <img src="assets/images/gpay.png">
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/search.js"></script>
+</body>
+
+</html>
