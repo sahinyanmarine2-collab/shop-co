@@ -418,7 +418,7 @@ logo.addEventListener("click", () => {
     const currentPage =
         window.location.pathname.split("/").pop();
 
-    if (currentPage === "homepage.html") {
+    if (currentPage === "index.html") {
 
         location.reload();
 
@@ -426,7 +426,7 @@ logo.addEventListener("click", () => {
 
     else {
 
-        window.location.href = "homepage.html";
+        window.location.href = "index.html";
 
     }
 
